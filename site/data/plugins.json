@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T12:19:10.239Z",
+  "generatedAt": "2026-12-05T12:02:20.346Z",
   "marketplaceStatsUrl": "https://api.omarchyplugins.com/v1/stats",
-  "catalogSize": 7368,
+  "catalogSize": 7400,
   "publisher": {
     "name": "Jeremy Longshore",
     "githubUrl": "https://github.com/jeremylongshore",
@@ -58,8 +58,8 @@
         "issues": []
       },
       "metrics": {
-        "views": 389,
-        "copies": 53,
+        "views": 393,
+        "copies": 54,
         "hearts": 0
       }
     },
@@ -105,7 +105,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 205,
+        "views": 206,
         "copies": 31,
         "hearts": 4
       }
@@ -152,7 +152,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 191,
+        "views": 192,
         "copies": 11,
         "hearts": 0
       }
@@ -199,7 +199,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 140,
+        "views": 141,
         "copies": 11,
         "hearts": 2
       }
@@ -245,7 +245,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 194,
+        "views": 195,
         "copies": 2,
         "hearts": 1
       }
@@ -291,7 +291,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 194,
+        "views": 195,
         "copies": 4,
         "hearts": 1
       }
@@ -387,7 +387,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 502,
+        "views": 503,
         "copies": 22,
         "hearts": 0
       }
@@ -433,8 +433,8 @@
         "issues": []
       },
       "metrics": {
-        "views": 239,
-        "copies": 16,
+        "views": 241,
+        "copies": 17,
         "hearts": 2
       }
     },
@@ -480,7 +480,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 163,
+        "views": 164,
         "copies": 6,
         "hearts": 0
       }
@@ -526,7 +526,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 111,
+        "views": 113,
         "copies": 5,
         "hearts": 1
       }
@@ -572,7 +572,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 169,
+        "views": 170,
         "copies": 8,
         "hearts": 1
       }
@@ -619,7 +619,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 305,
+        "views": 308,
         "copies": 9,
         "hearts": 2
       }
@@ -665,7 +665,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 152,
+        "views": 154,
         "copies": 4,
         "hearts": 1
       }
@@ -711,7 +711,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 315,
+        "views": 316,
         "copies": 6,
         "hearts": 1
       }
@@ -758,7 +758,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 303,
+        "views": 304,
         "copies": 29,
         "hearts": 4
       }
