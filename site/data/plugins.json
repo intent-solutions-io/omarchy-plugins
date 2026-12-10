@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T12:32:19.905Z",
+  "generatedAt": "2026-12-10T12:30:26.184Z",
   "marketplaceStatsUrl": "https://api.omarchyplugins.com/v1/stats",
-  "catalogSize": 7574,
+  "catalogSize": 7603,
   "publisher": {
     "name": "Jeremy Longshore",
     "githubUrl": "https://github.com/jeremylongshore",
@@ -46,7 +46,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T15:04:12Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:39:50Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -93,7 +93,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T09:11:17Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:23Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -140,7 +140,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T09:39:24Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:17Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -152,7 +152,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 198,
+        "views": 199,
         "copies": 11,
         "hearts": 0
       }
@@ -187,7 +187,7 @@
       },
       "github": {
         "stars": 1,
-        "defaultBranchUpdatedAt": "2026-11-15T09:11:06Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:30Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -199,7 +199,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 142,
+        "views": 144,
         "copies": 11,
         "hearts": 2
       }
@@ -233,7 +233,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T09:44:06Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:36Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -279,7 +279,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T08:49:59Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:05Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -325,7 +325,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T08:25:34Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:41:58Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 1
@@ -337,7 +337,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 230,
+        "views": 231,
         "copies": 19,
         "hearts": 3
       }
@@ -375,7 +375,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T09:01:44Z",
+        "defaultBranchUpdatedAt": "2026-12-10T08:42:11Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 6
@@ -421,7 +421,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-16T00:20:46Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:07Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -468,7 +468,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-16T00:25:54Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:23Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -514,7 +514,7 @@
       },
       "github": {
         "stars": 1,
-        "defaultBranchUpdatedAt": "2026-11-16T00:36:43Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:29Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -560,7 +560,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-16T00:29:39Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:39:59Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -607,7 +607,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-15T15:04:41Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:53Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -619,7 +619,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 309,
+        "views": 310,
         "copies": 9,
         "hearts": 2
       }
@@ -653,7 +653,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-16T00:34:39Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:41Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -699,7 +699,7 @@
       },
       "github": {
         "stars": 0,
-        "defaultBranchUpdatedAt": "2026-11-16T00:16:39Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:15Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 0
@@ -746,7 +746,7 @@
       },
       "github": {
         "stars": 2,
-        "defaultBranchUpdatedAt": "2026-11-15T10:01:32Z",
+        "defaultBranchUpdatedAt": "2026-12-10T05:40:35Z",
         "defaultBranch": "main",
         "archived": false,
         "openIssues": 1
@@ -758,7 +758,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 311,
+        "views": 313,
         "copies": 29,
         "hearts": 4
       }
@@ -771,7 +771,7 @@
     "pitch": "The skeleton every entry above is built from. BarWidget, Panel, a node-testable Model.js, the 12-gate pre-submit lane and CI, so a new widget starts already passing.",
     "github": {
       "stars": 0,
-      "defaultBranchUpdatedAt": "2026-11-15T15:04:47Z",
+      "defaultBranchUpdatedAt": "2026-12-10T05:40:47Z",
       "archived": false
     },
     "preview": {
