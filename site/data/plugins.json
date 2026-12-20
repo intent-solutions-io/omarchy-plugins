@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:00:43.828Z",
+  "generatedAt": "2026-12-20T11:52:41.408Z",
   "marketplaceStatsUrl": "https://api.omarchyplugins.com/v1/stats",
   "catalogSize": 6016,
   "publisher": {
@@ -337,7 +337,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 236,
+        "views": 237,
         "copies": 19,
         "hearts": 3
       }
@@ -572,7 +572,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 172,
+        "views": 173,
         "copies": 8,
         "hearts": 1
       }
@@ -758,8 +758,8 @@
         "issues": []
       },
       "metrics": {
-        "views": 321,
-        "copies": 31,
+        "views": 322,
+        "copies": 32,
         "hearts": 4
       }
     }
