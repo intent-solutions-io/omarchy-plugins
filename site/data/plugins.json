@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T12:17:12.750Z",
+  "generatedAt": "2026-12-27T12:21:29.289Z",
   "marketplaceStatsUrl": "https://api.omarchyplugins.com/v1/stats",
-  "catalogSize": 6234,
+  "catalogSize": 6262,
   "publisher": {
     "name": "Jeremy Longshore",
     "githubUrl": "https://github.com/jeremylongshore",
@@ -105,7 +105,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 208,
+        "views": 209,
         "copies": 31,
         "hearts": 4
       }
@@ -665,7 +665,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 160,
+        "views": 161,
         "copies": 4,
         "hearts": 1
       }
