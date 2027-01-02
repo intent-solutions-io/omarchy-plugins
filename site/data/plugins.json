@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T12:17:37.727Z",
+  "generatedAt": "2027-01-02T12:06:27.403Z",
   "marketplaceStatsUrl": "https://api.omarchyplugins.com/v1/stats",
-  "catalogSize": 6404,
+  "catalogSize": 6453,
   "publisher": {
     "name": "Jeremy Longshore",
     "githubUrl": "https://github.com/jeremylongshore",
@@ -58,7 +58,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 403,
+        "views": 404,
         "copies": 55,
         "hearts": 0
       }
@@ -96,7 +96,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T08:42:23Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 0
+        "openIssues": 1
       },
       "manifest": {
         "status": "aligned",
@@ -199,7 +199,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 146,
+        "views": 147,
         "copies": 11,
         "hearts": 2
       }
@@ -236,7 +236,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T08:42:36Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 0
+        "openIssues": 1
       },
       "manifest": {
         "status": "aligned",
@@ -328,7 +328,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T08:41:58Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 1
+        "openIssues": 2
       },
       "manifest": {
         "status": "aligned",
@@ -337,7 +337,7 @@
         "issues": []
       },
       "metrics": {
-        "views": 240,
+        "views": 242,
         "copies": 19,
         "hearts": 3
       }
@@ -378,7 +378,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T08:42:11Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 6
+        "openIssues": 7
       },
       "manifest": {
         "status": "aligned",
@@ -424,7 +424,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T05:40:07Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 0
+        "openIssues": 1
       },
       "manifest": {
         "status": "aligned",
@@ -517,7 +517,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T05:40:29Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 0
+        "openIssues": 1
       },
       "manifest": {
         "status": "aligned",
@@ -619,8 +619,8 @@
         "issues": []
       },
       "metrics": {
-        "views": 319,
-        "copies": 9,
+        "views": 322,
+        "copies": 10,
         "hearts": 2
       }
     },
@@ -749,7 +749,7 @@
         "defaultBranchUpdatedAt": "2026-12-10T05:40:35Z",
         "defaultBranch": "main",
         "archived": false,
-        "openIssues": 1
+        "openIssues": 3
       },
       "manifest": {
         "status": "aligned",
